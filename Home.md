@@ -10,5 +10,6 @@ Intended to be a small plugin with features as shown below:
   - **Typewriter**.
   - **Sine wave**.
 - **Both on single line labels and rich labels**.
-- _Dialog system with portraits_.
+- **Dialog system with portraits**.
+- **Callback functions for dialogs**.
 - Maybe more.
